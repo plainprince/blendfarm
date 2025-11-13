@@ -1,0 +1,22 @@
+{
+  "name": "blendfarm",
+  "version": "1.0.0",
+  "description": "Distributed Blender render farm with performance-based sample allocation",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "bun run index.js",
+    "master": "bun run index.js --master",
+    "slave": "bun run index.js --slave"
+  },
+  "keywords": ["blender", "render", "farm", "distributed"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "dotenv": "^17.2.3",
+    "fluent-ffmpeg": "^2.1.3",
+    "sharp": "^0.33.0",
+    "ws": "^8.14.2"
+  }
+}

@@ -1,0 +1,10 @@
+node_modules/
+bun.lockb
+cache/
+render/
+blender/
+*.png
+*.blend1
+*.log
+.DS_Store
+
