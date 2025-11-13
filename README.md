@@ -357,5 +357,5 @@ Optional:
 
 ## License
 
-ISC
+GPLv3
 
